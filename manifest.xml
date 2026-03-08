@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="YOUR-APP-UUID-HERE" name="CYTW" launchLabel="CYTW" minSdkVersion="4.0.0" targetSdkVersion="4.2.0" type="app">
+        <iq:products>
+            <iq:product id="tactix7pro_ballistic"/>
+            <iq:product id="tactix7pro"/>
+            <iq:product id="tactix8"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="BluetoothLowEnergy"/>
+            <iq:uses-permission id="Location"/>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="Ant"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+            <iq:language>deu</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>

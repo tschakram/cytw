@@ -1,0 +1,13 @@
+project.manifest = manifest.xml
+
+# Tactix 7 Pro Ballistic
+[tactix7pro_ballistic].sourcePath = source
+[tactix7pro_ballistic].resourcePath = resources
+
+# Tactix 7 Pro
+[tactix7pro].sourcePath = source
+[tactix7pro].resourcePath = resources
+
+# Tactix 8
+[tactix8].sourcePath = source
+[tactix8].resourcePath = resources

@@ -1,0 +1,24 @@
+# Connect IQ build artifacts
+bin/
+*.prg
+*.prg.debug
+*.iq
+
+# Developer key — NEVER commit
+*.pem
+*.der
+developer_key*
+
+# SDK paths (local)
+.vscode/settings.json
+
+# Loot / scan results — personal data
+loot/
+*.json
+!config.example.json
+
+# Python helper scripts output
+output/
+
+# macOS
+.DS_Store
